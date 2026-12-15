@@ -1,0 +1,2 @@
+Part 1: 86 rows x 2019 seeds x 5 streams x 2986 windows: 0 hits
+Part 2: 24 rows x 2 streams x 49998 windows: 0 hits
